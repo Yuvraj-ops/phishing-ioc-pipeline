@@ -1,0 +1,9 @@
+# Core dependencies for the Phishing IOC Pipeline
+
+requests>=2.31.0        # For calling VirusTotal, urlscan.io, and MISP REST APIs
+python-dotenv>=1.0.0     # Loads API keys from a .env file instead of hardcoding them
+colorama>=0.4.6          # Colored terminal output, makes the CLI report readable
+
+# Optional, only needed if you extend the project (see README "Next Steps"):
+# tldextract>=5.1.1      # Reliably splits URLs into domain/subdomain/suffix
+# python-magic>=0.4.27   # Detects real file type of attachments (not just extension)

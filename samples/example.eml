@@ -1,0 +1,49 @@
+Delivered-To: victim@example-corp.com
+Received: from mail-relay-92.suspicious-vps.net (unknown [203.0.113.55])
+	by mx.example-corp.com with ESMTPS id abc123
+	for <victim@example-corp.com>; Wed, 22 Jul 2026 09:12:41 +0000
+Received: from webmail.freehost-provider.com (webmail.freehost-provider.com [198.51.100.22])
+	by mail-relay-92.suspicious-vps.net; Wed, 22 Jul 2026 09:12:30 +0000
+From: "IT Security Team" <it-support@paypa1-secure.com>
+Reply-To: security-alerts@paypa1-secure.com
+Return-Path: <bounce@paypa1-secure.com>
+To: victim@example-corp.com
+Subject: URGENT: Your account has been suspended - Action required
+Date: Wed, 22 Jul 2026 09:12:00 +0000
+Message-ID: <20260722091200.ABC123@paypa1-secure.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY123"
+
+--BOUNDARY123
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We have detected unusual activity on your account. Your account has been
+temporarily suspended. To restore access, please verify your identity
+immediately by clicking the link below:
+
+http://secure-paypa1-verification.com/login?user=victim@example-corp.com
+
+If you do not verify within 24 hours, your account will be permanently
+closed.
+
+We have also attached a copy of the suspicious activity log for your
+records.
+
+Regards,
+IT Security Team
+
+--BOUNDARY123
+Content-Type: application/pdf; name="Activity_Log.pdf"
+Content-Disposition: attachment; filename="Activity_Log.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PC9UeXBlIC9DYXRhbG9nIC9QYWdlcyAyIDAgUj4+CmVu
+ZG9iagoyIDAgb2JqCjw8L1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDE+PgplbmRv
+YmoKMyAwIG9iago8PC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgNjEy
+IDc5Ml0+PgplbmRvYmoKeHJlZgowIDQKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAw
+MDAwIG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAp0cmFpbGVyCjw8
+L1NpemUgNCAvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgoxOTAKJSVFT0YK
+
+--BOUNDARY123--

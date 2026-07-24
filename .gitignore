@@ -1,0 +1,15 @@
+# Never push your real secrets
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Output reports (optional — you may WANT to keep these, remove this line if so)
+output/*.json
+output/*.txt
+
+# OS junk
+.DS_Store
