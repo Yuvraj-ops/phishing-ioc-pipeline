@@ -28,7 +28,7 @@ it's real, then write it up. This tool automates that entire chain.
                                 prints report, saves JSON
    |
    v
-[misp/misp_client.py]      --> (optional) creates MISP event + attributes (MISP Feature is Not Fully Tested...... but i left it for you.)
+[misp/misp_client.py]      --> (optional) creates MISP event + attributes
 ```
 
 ## Project structure
@@ -142,8 +142,7 @@ The email's overall verdict is the worst verdict among all its IOCs.
 - Add SPF/DKIM/DMARC authentication result parsing from the headers
 
 
-
-------------------- Yeah yeah yeah !!!!! I Vibe Coded it. So does everyone...... ---------- But the Use case is real. try it, you'll love it, maybe you can add something yourself. ------ Only Love---------
+------ Only Love---------
 
 
 ########## Yuvraj Niroula#############
